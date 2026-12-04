@@ -33,6 +33,14 @@ spec:
       containers:
       - name: backend
         image: kumarprashanth/backend:v1
+        resources: 
+          requests:
+            cpu: 100m
+            memory: 128Mi
+          # limits should be greter than or equalts to requests. 
+          limits: 
+            cpu: 100m
+            memory: 128Mi 
         envFrom:
         - configMapRef:
             name: mysql
