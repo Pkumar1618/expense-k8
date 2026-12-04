@@ -24,6 +24,14 @@ spec:
       containers:
       - name: frontend
         image: kumarprashanth/frontend:v1
+        resources: 
+          requests:
+            cpu: 100m
+            memory: 128Mi
+          # limits should be greter than or equalts to requests. 
+          limits: 
+            cpu: 100m
+            memory: 128Mi 
 ---
 apiVersion: v1
 kind: Service
